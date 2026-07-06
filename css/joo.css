@@ -1,0 +1,67 @@
+/* srart Global */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --main-color: #2196f3;
+    --main-color-alt: #1787e0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+ul {
+    list-style: none;
+}
+
+.container {
+    padding: 0 15px;
+    margin: 0 auto;
+}
+@media (min-width: 768px) { /* Small */
+    .container {
+        width: 750px;
+    }
+}
+@media (min-width: 992px) {/* Medium */
+    .container {
+        width: 970px;
+    }
+}
+@media (min-width: 1200px) {/* Large */
+    .container {
+        width: 1170px;
+    }
+}
+
+/* end Global */
+/* start Header */
+/* end Header */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
+/* start */
+/* end */
